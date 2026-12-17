@@ -28,7 +28,7 @@
 ## 🖼 界面预览
 
 <p align="center">
-  <img src="docs/screenshots/dashboard.png" width="880" alt="学习首页：今日目标、学习打卡面板、今日推荐与快速开始">
+  <img src="https://aka.doubaocdn.com/s/dWTP33hxny" width="880" alt="学习首页：今日目标、学习打卡面板、今日推荐与快速开始">
 </p>
 
 <p align="center"><em>学习首页 —— 今日目标环 · 学习打卡面板 · 今日推荐 · 快速开始</em></p>
@@ -67,7 +67,7 @@
 每节课固定包含 **单词 / 语法 / 口语 / 听力** 四个学习环节，内容配比为 8 个核心词汇（个别高级课 6 个）、3 道语法题、2 句跟读、3 道听力题；四环节全部完成后课程标记为已完成，并解锁「继续下一课」与进阶提示。
 
 <p align="center">
-  <img src="docs/screenshots/lesson.png" width="820" alt="课程学习二级页：单词、语法、口语、听力四个环节目录">
+  <img src="https://aka.doubaocdn.com/s/XqKGvWdkI3" width="820" alt="课程学习二级页：单词、语法、口语、听力四个环节目录">
 </p>
 
 <p align="center"><em>课程学习二级页 —— 四个环节的完成度一目了然</em></p>
@@ -82,7 +82,7 @@
 | 🎧 听力训练 | TTS 朗读 + 0.55x 慢速重播 + 听后理解选择题，训练真实语速下的抓取能力 |
 
 <p align="center">
-  <img src="docs/screenshots/flashcards.png" width="780" alt="单词闪卡：3D 翻转卡片与认识/模糊/不认识三档反馈">
+  <img src="https://aka.doubaocdn.com/s/w6LDYGKRmK" width="780" alt="单词闪卡：3D 翻转卡片与认识/模糊/不认识三档反馈">
 </p>
 
 <p align="center"><em>单词闪卡 —— 3D 翻转 + 三档反馈，生词自动进入间隔重复</em></p>
@@ -100,7 +100,7 @@
 - **阅读记录**：标记已读（首次 +5 XP，记录阅读进度，首页入口显示「已读 x / 18」），不影响原有课程进度与复习队列。
 
 <p align="center">
-  <img src="docs/screenshots/reading.png" width="860" alt="课文阅读：双语对照、生词点查与全文朗读">
+  <img src="https://aka.doubaocdn.com/s/116bi5vQ7V" width="860" alt="课文阅读：双语对照、生词点查与全文朗读">
 </p>
 
 <p align="center"><em>课文阅读 —— 双语对照 · 生词点查 · 全文/逐句朗读 · 标记已读</em></p>
@@ -115,7 +115,7 @@
 > 学习进度页保留原有的 **28 天打卡热力图** 与 **14 天 XP 曲线**，与首页打卡面板形成「近期节奏 + 长期坚持」的双层视图。
 
 <p align="center">
-  <img src="docs/screenshots/checkin.png" width="540" alt="学习打卡面板：连续打卡天数、今日目标进度与最近 14 天打卡格">
+  <img src="https://aka.doubaocdn.com/s/9jWde8bxsx" width="540" alt="学习打卡面板：连续打卡天数、今日目标进度与最近 14 天打卡格">
 </p>
 
 <p align="center"><em>学习打卡面板 —— 连续打卡 · 今日目标 · 最近 14 天节奏 · 本月打卡</em></p>
@@ -129,7 +129,7 @@
 - **定级测试**：每门语言 6 道题，按正确率推荐起点级别，并据此调整学习路径。
 
 <p align="center">
-  <img src="docs/screenshots/progress.png" width="860" alt="学习进度：近 14 天 XP 曲线、28 天热力图与四大模块正确率">
+  <img src="https://aka.doubaocdn.com/s/KDF1WFLv1f" width="860" alt="学习进度：近 14 天 XP 曲线、28 天热力图与四大模块正确率">
 </p>
 
 <p align="center"><em>学习进度 —— XP 曲线 · 28 天打卡热力图 · 模块正确率 · 各语言进度</em></p>
@@ -167,7 +167,7 @@
 - 组件：主按钮浅蓝实心、次要按钮白底细边框；标签为胶囊形，选中态 `#EAF2FC` 浅蓝底 + 主色文字；图表全部为手写 SVG / CSS。
 
 <p align="center">
-  <img src="docs/screenshots/mobile.png" width="280" alt="移动端窄屏响应式：侧边栏折叠为图标栏">
+  <img src="https://aka.doubaocdn.com/s/1maNGumC81" width="280" alt="移动端窄屏响应式：侧边栏折叠为图标栏">
 </p>
 
 <p align="center"><em>窄屏适配 —— ≤900px 侧边栏折叠为图标栏，≤700px 顶栏与内容单列排布</em></p>
@@ -198,7 +198,7 @@ py -m http.server 8080
 演示账号预置了 520 XP、连续 4 天打卡、部分课程进度与复习队列等学习数据，登录后即可体验全部页面与状态；也可以在登录页点击 **「游客快速体验」** 直接开始。
 
 <p align="center">
-  <img src="docs/screenshots/login.png" width="860" alt="登录 / 注册页：演示账号与游客快速体验入口">
+  <img src="https://aka.doubaocdn.com/s/lybpA7NL1E" width="860" alt="登录 / 注册页：演示账号与游客快速体验入口">
 </p>
 
 <p align="center"><em>登录 / 注册 —— 米白 + 浅蓝柔光界面，支持演示账号与游客快速体验</em></p>
@@ -208,10 +208,10 @@ py -m http.server 8080
 ```
 .
 ├── index.html              # 全部应用：页面结构 + 样式 + 逻辑 + 课程数据（约 2500 行）
-├── README.md               # 项目说明（本文件）
-└── docs/
-    └── screenshots/        # 8 张界面截图（首页 / 登录 / 课程 / 闪卡 / 阅读 / 打卡 / 进度 / 移动端）
+└── README.md               # 项目说明（本文件）
 ```
+
+> 界面截图以托管图片链接形式嵌入 README，未随仓库提交二进制图片文件。
 
 运行应用只需要 `index.html`。
 
